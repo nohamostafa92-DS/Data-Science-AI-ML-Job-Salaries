@@ -1,5 +1,11 @@
 # Data Science, AI & ML Job Salaries Analysis and Prediction
 
+## 🚀 Live Streamlit Application
+
+Try the interactive application here:
+
+[Data Science Job Salaries – Salary Analysis and Prediction](https://data-science-job-salaries.streamlit.app/)
+
 ## 1. Project Overview
 
 This project analyzes salaries in the Data Science, Artificial Intelligence (AI), and Machine Learning (ML) fields using Python, SQL, and Machine Learning.
