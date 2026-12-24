@@ -97,22 +97,25 @@ Predictions are estimates based on historical data and do not guarantee actual m
 
 ## 6. Project Structure
 
-```text
 Data Science jobs/
 │
 ├── app.py
 ├── requirements.txt
-├── salaries_cleaned.csv
+├── README.md
+├── .gitignore
+│
 ├── salaries.csv
-├── Data Dictionary.xlsx
+├── salaries_cleaned.csv
+├── Data Dictionary.csv
 ├── salaries_analysis.sql
+│
 ├── Data_Science_AI_ML_Job_Salaries_in_2025.ipynb
+├── Data_Science_AI_ML_Job_Salaries_Final_Report.pdf
+├── Data_Science_AI_ML_Job_Salaries_Final_Presentation.pptx
 │
-├── models/
-│   └── best_model.pkl
-│
-└── README.md
-```
+└── models/
+    ├── best_model.pkl
+    └── .gitkeep
 
 ## 7. How to Run the Project
 
