@@ -97,7 +97,7 @@ Predictions are estimates based on historical data and do not guarantee actual m
 
 ## 6. Project Structure
 
-Data Science jobs/
+```textData Science jobs/
 │
 ├── app.py
 ├── requirements.txt
@@ -115,7 +115,7 @@ Data Science jobs/
 │
 └── models/
     ├── best_model.pkl
-    └── .gitkeep
+    └── .gitkeep```
 
 ## 7. How to Run the Project
 
