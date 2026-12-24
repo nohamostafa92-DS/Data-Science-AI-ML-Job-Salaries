@@ -1,0 +1,5 @@
+experience_level,experience_level_defintion,employment_type,employment_type_defintion,remote_ratio,remote_ratio_defintion,company_size,company_size_defintion,employee_residence,company_location
+EN,Entry-level / Junior,FT,Full-time,0,No remote work (On-site),S,Small (1–50 employees),ISO 3166-1 alpha-2 code,ISO 3166-1 alpha-2 code
+MI,Mid-level / Intermediate,PT,Part-time,50,Hybrid (partially remote),M,Medium (51–500 employees),,
+SE,Senior-level,CT,Contract,100,Fully remote,L,Large (501+ employees),,
+EX,Executive / Director,FL,Freelance,,,,,,
